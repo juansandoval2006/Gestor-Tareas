@@ -1,0 +1,185 @@
+/* Pantallas de acceso: login, registro y recuperar clave */
+.pantalla-acceso {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.tarjeta-acceso {
+    width: 100%;
+    max-width: 420px;
+
+    padding: 36px;
+
+    background: var(--color-tarjeta);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+
+    box-shadow: var(--sombra);
+}
+
+.titulo-acceso {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 1.9rem;
+    font-weight: 700;
+}
+
+.subtitulo-acceso {
+    text-align: center;
+    color: var(--color-texto-suave);
+    margin-bottom: 26px;
+    font-size: 0.95rem;
+}
+
+.formulario-acceso {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.formulario-acceso label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--color-texto-suave);
+}
+
+.formulario-acceso input {
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: #f7f6fd;
+    border: 1.5px solid var(--color-borde);
+    color: var(--color-texto);
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.95rem;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.formulario-acceso input:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    background: #ffffff;
+}
+
+.formulario-acceso input::placeholder {
+    color: #a6a3bd;
+}
+
+/* Botones, los dos sabores que usamos en toda la app */
+.boton-principal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 12px 18px;
+    border-radius: 999px;
+
+    background: linear-gradient(135deg, var(--color-primario), var(--color-primario-fuerte));
+
+    border: none;
+    color: #ffffff;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+    box-shadow: 0 8px 18px rgba(124, 92, 255, 0.3);
+}
+
+.boton-principal:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(124, 92, 255, 0.38);
+}
+
+.boton-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 11px 18px;
+    border-radius: 999px;
+
+    background: #ffffff;
+    border: 1.5px solid var(--color-borde);
+    color: var(--color-texto);
+    font-family: 'Nunito', sans-serif;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.boton-secundario:hover {
+    background: #f3f1fb;
+    transform: translateY(-2px);
+}
+
+.enlaces-acceso {
+    margin-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.enlaces-acceso a {
+    text-decoration: none;
+    color: var(--color-primario);
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+.enlaces-acceso a:hover {
+    text-decoration: underline;
+}
+
+/* Encabezado del panel principal (dashboard) */
+.encabezado-panel {
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.encabezado-panel h1 {
+    font-size: 2rem;
+    margin-bottom: 6px;
+}
+
+.encabezado-panel p {
+    color: var(--color-texto-suave);
+}
+
+.contenedor-app {
+    width: 100%;
+    max-width: 1200px;
+    margin: 36px auto;
+    padding: 28px;
+
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid var(--color-borde);
+    border-radius: 22px;
+
+    box-shadow: var(--sombra);
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.rejilla-panel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.acciones-panel {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}

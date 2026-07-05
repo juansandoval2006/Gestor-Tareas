@@ -1,0 +1,62 @@
+/* Estilos generales de toda la app */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap');
+
+/* reseteo basico que nos enseñaron en clase */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* colores principales de la app */
+    --color-fondo: #f3f1fb;
+    --color-tarjeta: #ffffff;
+    --color-borde: #e4e0f7;
+
+    --color-primario: #7c5cff;
+    --color-primario-fuerte: #6444e0;
+
+    --color-acento: #ff8a5b;
+    --color-exito: #16a34a;
+    --color-alerta: #f59e0b;
+    --color-peligro: #ef4444;
+
+    --color-texto: #2c2a3d;
+    --color-texto-suave: #6f6c85;
+
+    --radio: 18px;
+    --sombra: 0 10px 28px rgba(124, 92, 255, 0.14);
+}
+
+h1, h2, h3 {
+    font-family: 'Quicksand', sans-serif;
+    letter-spacing: 0.2px;
+    color: var(--color-texto);
+}
+
+p {
+    line-height: 1.6;
+    color: var(--color-texto-suave);
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    min-height: 100vh;
+    color: var(--color-texto);
+
+    /* fondo suave en degradado, nada de tema oscuro esta vez */
+    background: linear-gradient(160deg, #eef0ff 0%, #f6f1fb 55%, #fff5ec 100%);
+    background-attachment: fixed;
+}
+
+/* en pantallas chicas achicamos un poco los espacios */
+@media (max-width: 768px) {
+    .tarjeta-acceso {
+        padding: 24px;
+    }
+
+    .tarjeta-panel {
+        padding: 16px;
+    }
+}

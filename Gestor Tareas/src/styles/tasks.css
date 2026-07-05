@@ -1,0 +1,214 @@
+/* Estilos de las tarjetas de tareas del dashboard */
+.tarjeta-tarea {
+    padding: 20px;
+    margin-bottom: 16px;
+
+    background: var(--color-tarjeta);
+    border: 1px solid var(--color-borde);
+    border-radius: 16px;
+
+    transition: transform 0.2s ease, border-color 0.2s ease;
+
+    cursor: pointer;
+}
+
+.tarjeta-tarea:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-primario);
+}
+
+.cabecera-tarea {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.titulo-tarea {
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.icono-flecha {
+    color: var(--color-primario);
+    display: flex;
+    align-items: center;
+}
+
+.cuerpo-tarea {
+    margin-top: 10px;
+}
+
+.contenido-tarea {
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.acciones-tarea {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.info-tarea {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.descripcion-tarea {
+    color: var(--color-texto-suave);
+    margin-bottom: 12px;
+}
+
+.meta-tarea {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    color: var(--color-texto-suave);
+    font-size: 0.9rem;
+}
+
+.etiqueta-estado {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 5px 12px;
+    border-radius: 999px;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+
+    width: fit-content;
+}
+
+.estado-pendiente {
+    background: rgba(245, 158, 11, 0.15);
+    color: #b45309;
+}
+
+.estado-completado {
+    background: rgba(22, 163, 74, 0.15);
+    color: #15803d;
+}
+
+.temporizador-tarea {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--color-borde);
+    background: #f7f6fd;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.seccion-tarea {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px dashed var(--color-borde);
+}
+
+.seccion-tarea h4 {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.formulario-edicion {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input-archivo {
+    width: 100%;
+    padding: 10px;
+    border-radius: 12px;
+    background: #f7f6fd;
+    border: 1px solid var(--color-borde);
+    color: var(--color-texto-suave);
+    margin-bottom: 10px;
+}
+
+.input-tarea {
+    width: 100%;
+    margin: 4px 0;
+    padding: 11px 14px;
+    border-radius: 12px;
+    background: #f7f6fd;
+    border: 1.5px solid var(--color-borde);
+    color: var(--color-texto);
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.92rem;
+    transition: border-color 0.2s ease;
+}
+
+.input-tarea:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    background: #ffffff;
+}
+
+.input-tarea::placeholder {
+    color: #a6a3bd;
+}
+
+.lista-comentarios,
+.lista-adjuntos {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.item-comentario {
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #f7f6fd;
+}
+
+.item-comentario small {
+    color: var(--color-texto-suave);
+}
+
+.item-adjunto img {
+    border-radius: 10px;
+}
+
+.item-adjunto a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--color-primario);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+
+    .cabecera-tarea {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .meta-tarea {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .acciones-tarea {
+        flex-direction: column;
+    }
+
+    .acciones-tarea button {
+        width: 100%;
+    }
+}
